@@ -1,0 +1,19 @@
+# Requirements pour l'application Kivy Blog
+# Emplacement: kivy_blog_app/requirements.txt
+
+# Framework Kivy
+kivy==2.3.0
+kivymd==1.1.1
+
+# Requêtes HTTP
+requests==2.31.0
+
+# Notifications
+plyer==2.1.0
+
+# Gestion des images
+Pillow==10.2.0
+
+# Pour Android (optionnel, utilisé lors du build)
+# buildozer==1.5.0
+# python-for-android==2023.12.17
